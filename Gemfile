@@ -17,7 +17,7 @@ gem 'devise-i18n'
 # Database
 gem 'pg'
 # Web server
-gem 'puma'
+gem 'puma', '~> 7.2.5'
 
 # Assets
 gem 'jquery-rails'
