@@ -1,5 +1,5 @@
 # Base image
-FROM ruby:3.3.9
+FROM ruby:3.3.14
 
 MAINTAINER rakvium@gmail.com
 
