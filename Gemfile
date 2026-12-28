@@ -69,13 +69,13 @@ end
 
 # Use rspec+selenium_webdriver+capybara as for test
 group :test do
-  gem 'capybara', '~> 2.2'
+  gem 'capybara', '~> 3.40'
   gem 'database_cleaner-active_record'
   gem 'factory_bot_rails'
   gem 'i18n-spec'
   gem 'rspec-rails', '~> 7.1'
 
-  gem 'selenium-webdriver', '~> 2.37'
+  gem 'selenium-webdriver', '>= 4.55'
   gem 'shoulda-matchers', '~> 6.4'
   gem 'simplecov', require: false
 end
